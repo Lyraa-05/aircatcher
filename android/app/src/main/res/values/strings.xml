@@ -3,7 +3,6 @@
     <string name="app_name">AirCatcher</string>
 
     <!-- Menu -->
-    <string name="tagline">Spot it. Catch it. Collect it.</string>
     <string name="my_collection">My Collection</string>
     <string name="live_map">Live Map</string>
 

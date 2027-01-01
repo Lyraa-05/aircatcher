@@ -27,15 +27,6 @@
         android:textSize="36sp"
         android:textStyle="bold" />
 
-    <TextView
-        android:id="@+id/menuTagline"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:alpha="0.8"
-        android:text="@string/tagline"
-        android:textColor="@color/white"
-        android:textSize="16sp" />
-
     <com.google.android.material.button.MaterialButton
         android:id="@+id/collectionButton"
         android:layout_width="match_parent"
