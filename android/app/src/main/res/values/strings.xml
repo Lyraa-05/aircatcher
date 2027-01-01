@@ -9,8 +9,13 @@
 
     <!-- Live map -->
     <string name="loading_aircraft">Loading aircraft…</string>
-    <string name="aircraft_count">%1$d aircraft within %2$d nm</string>
+    <string name="aircraft_count">%1$d aircraft</string>
+    <string name="aircraft_count_in_range">%1$d aircraft · %2$d in range</string>
+    <string name="distance_away">%1$s km away</string>
+    <string name="out_of_range">Out of range – get within %1$d km</string>
+    <string name="waiting_for_location">Waiting for your location</string>
     <string name="adsb_error">adsb.lol error: %1$s</string>
+    <string name="adsb_busy">adsb.lol is busy – retrying in %1$d s</string>
     <string name="my_location">My location</string>
     <string name="catch_plane">Catch!</string>
     <string name="in_collection">In your collection</string>
