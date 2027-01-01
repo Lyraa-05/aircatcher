@@ -2,4 +2,5 @@
 <resources>
     <!-- Sampled from the icon artwork background -->
     <color name="brand_blue">#044795</color>
+    <color name="background">#F5F8FC</color>
 </resources>
