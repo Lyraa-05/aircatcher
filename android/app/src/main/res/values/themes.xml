@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Base theme for all activities; Compose draws the content, this sets the window colours -->
-    <style name="Theme.AirCatcher" parent="android:Theme.Material.Light.NoActionBar">
-        <item name="android:colorPrimary">@color/brand_blue</item>
-        <item name="android:colorAccent">@color/brand_blue</item>
+    <!-- Base application theme (MaterialComponents, like the Mobile App Development assignment) -->
+    <style name="Theme.AirCatcher" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/brand_blue</item>
+        <item name="colorPrimaryVariant">@color/brand_blue_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/brand_blue</item>
+        <item name="colorSecondaryVariant">@color/brand_blue_dark</item>
+        <item name="colorOnSecondary">@color/white</item>
+
         <item name="android:windowBackground">@color/background</item>
     </style>
 
-    <!-- Splash for the launcher activity only (core-splashscreen backports the Android 12 splash) -->
+    <!-- Splash screen shown while the app starts, then switches to the normal theme -->
     <style name="Theme.AirCatcher.Starting" parent="Theme.SplashScreen">
         <item name="windowSplashScreenBackground">@color/brand_blue</item>
         <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher_foreground</item>
