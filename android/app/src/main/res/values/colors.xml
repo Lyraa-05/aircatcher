@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Sampled from the icon artwork background -->
+    <!-- Chelsea blue, sampled from the icon artwork background -->
     <color name="brand_blue">#044795</color>
+    <color name="brand_blue_dark">#02305F</color>
     <color name="background">#F5F8FC</color>
+    <color name="white">#FFFFFF</color>
+    <color name="status_background">#CC000000</color>
+    <color name="status_error">#FFCDD2</color>
 </resources>
